@@ -1,0 +1,109 @@
+{
+  "project": "AI Detection & Scientific Text Rephrasing Pipeline (aidetect)",
+  "thresholds": {
+    "target_ai_threshold": 0.10,
+    "flagged_sentence_threshold": 0.15,
+    "binary_is_ai_threshold": 0.50
+  },
+  "e2e_test_suite": {
+    "runner": "python run_e2e_tests.py",
+    "total_e2e_tests": 122,
+    "passed_e2e_tests": 122,
+    "e2e_elapsed_seconds": 1.193,
+    "tiers": [
+      {
+        "tier": "Tier 1: Feature Coverage (10 Features)",
+        "tests": 53,
+        "passed": 53,
+        "failed": 0,
+        "elapsed_seconds": 0.148
+      },
+      {
+        "tier": "Tier 2: Boundary & Corner Cases",
+        "tests": 52,
+        "passed": 52,
+        "failed": 0,
+        "elapsed_seconds": 0.086
+      },
+      {
+        "tier": "Tier 3: Pairwise Combinations & Interactions",
+        "tests": 12,
+        "passed": 12,
+        "failed": 0,
+        "elapsed_seconds": 0.079
+      },
+      {
+        "tier": "Tier 4: Realistic Real-World Scenarios",
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "elapsed_seconds": 0.295
+      }
+    ],
+    "operational_stress_suite": {
+      "tests": 24,
+      "passed": 24,
+      "failed": 0,
+      "elapsed_seconds": 0.077
+    },
+    "combined_total_tests": 146,
+    "combined_passed": 146
+  },
+  "offline_perplexity_calibration": [
+    {
+      "sample_id": "casual_human",
+      "category": "Human Personal Prose",
+      "score": 0.017,
+      "is_ai": false,
+      "is_target_met": true,
+      "flagged_sentences": 0,
+      "total_sentences": 2,
+      "elapsed_ms": 3.52
+    },
+    {
+      "sample_id": "wiki_history",
+      "category": "Encyclopedic History",
+      "score": 0.02,
+      "is_ai": false,
+      "is_target_met": true,
+      "flagged_sentences": 0,
+      "total_sentences": 2,
+      "elapsed_ms": 0.65
+    },
+    {
+      "sample_id": "ieee_gnn_abstract",
+      "category": "IEEE/ACM Technical Prose",
+      "score": 0.02,
+      "is_ai": false,
+      "is_target_met": true,
+      "flagged_sentences": 0,
+      "total_sentences": 5,
+      "elapsed_ms": 1.05
+    },
+    {
+      "sample_id": "ai_boilerplate",
+      "category": "AI Boilerplate + Em-Dash + 1st Person",
+      "score": 0.965,
+      "is_ai": true,
+      "is_target_met": false,
+      "flagged_sentences": 2,
+      "total_sentences": 2,
+      "elapsed_ms": 0.60
+    }
+  ],
+  "pipeline_convergence": {
+    "perplexity_rule_based_5iter": {
+      "initial_score": 0.965,
+      "final_score": 0.2635,
+      "relative_reduction_pct": 72.69,
+      "iterations": 5,
+      "validation_passed": true
+    },
+    "mock_scripted_convergence": {
+      "trajectory": [0.95, 0.45, 0.05],
+      "target_threshold": 0.10,
+      "iterations_to_converge": 2,
+      "is_target_met": true
+    }
+  }
+}
