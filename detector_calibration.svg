@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <rect width="1200" height="520" fill="#FBF7EE"/>
+
+  <!-- Header -->
+  <text x="600" y="44" font-family="Georgia, Times New Roman, serif" font-size="28" font-weight="700" fill="#18181B" text-anchor="middle">Offline Detector Calibration &amp; Convergence Benchmark</text>
+  <text x="600" y="70" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#52525B" text-anchor="middle">Observed PerplexityAnalyzerAdapter Scores &amp; RephrasePipeline Convergence vs. ScoreThresholds</text>
+
+  <!-- Main Chart Card -->
+  <rect x="44" y="96" width="1116" height="392" rx="12" fill="#18181B"/>
+  <rect x="40" y="92" width="1116" height="392" rx="12" fill="#FFFDF7" stroke="#18181B" stroke-width="3"/>
+
+  <!-- Plot Area: x=330..1080 (width 750 = 100%), y=130..420 -->
+  <!-- Grid & Threshold Vertical Lines -->
+  <!-- 0% -->
+  <line x1="330" y1="130" x2="330" y2="425" stroke="#18181B" stroke-width="2.5"/>
+  <text x="330" y="448" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#18181B" text-anchor="middle">0%</text>
+
+  <!-- 10% TARGET_AI_THRESHOLD (x = 330 + 75 = 405) -->
+  <line x1="405" y1="130" x2="405" y2="425" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="405" y="122" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#166534" text-anchor="middle">10% Target</text>
+  <text x="405" y="448" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#166534" text-anchor="middle">0.10</text>
+
+  <!-- 15% FLAGGED_THRESHOLD (x = 330 + 112.5 = 442.5) -->
+  <line x1="442.5" y1="130" x2="442.5" y2="425" stroke="#D97706" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="462" y="122" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#92400E" text-anchor="middle">15% Flag</text>
+
+  <!-- 50% IS_AI_THRESHOLD (x = 330 + 375 = 705) -->
+  <line x1="705" y1="130" x2="705" y2="425" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="705" y="122" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#991B1B" text-anchor="middle">50% Binary AI</text>
+  <text x="705" y="448" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#991B1B" text-anchor="middle">0.50</text>
+
+  <!-- 100% (x = 1080) -->
+  <line x1="1080" y1="130" x2="1080" y2="425" stroke="#E4E4E7" stroke-width="1.5"/>
+  <text x="1080" y="448" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#18181B" text-anchor="middle">100%</text>
+
+  <!-- Bar 1: Casual Human (1.7% -> 12.75px) -->
+  <text x="316" y="166" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="end">Casual Human Prose</text>
+  <rect x="330" y="146" width="14" height="28" rx="4" fill="#22C55E" stroke="#18181B" stroke-width="2"/>
+  <text x="354" y="165" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#166534">1.70% (0.017)</text>
+
+  <!-- Bar 2: Wiki History (2.0% -> 15px) -->
+  <text x="316" y="214" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="end">Encyclopedic History</text>
+  <rect x="330" y="194" width="16" height="28" rx="4" fill="#22C55E" stroke="#18181B" stroke-width="2"/>
+  <text x="356" y="213" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#166534">2.00% (0.020)</text>
+
+  <!-- Bar 3: IEEE GNN Abstract (2.0% -> 15px) -->
+  <text x="316" y="262" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="end">IEEE/ACM GNN Abstract</text>
+  <rect x="330" y="242" width="16" height="28" rx="4" fill="#22C55E" stroke="#18181B" stroke-width="2"/>
+  <text x="356" y="261" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#166534">2.00% (0.020)</text>
+
+  <!-- Bar 4: AI Boilerplate Initial (96.5% -> 723.75px) -->
+  <text x="316" y="310" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="end">AI Boilerplate (Initial)</text>
+  <rect x="330" y="290" width="724" height="28" rx="4" fill="#EF4444" stroke="#18181B" stroke-width="2"/>
+  <text x="1062" y="309" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#991B1B">96.5%</text>
+
+  <!-- Bar 5: Rule-Based 5-Iter Output (26.35% -> 197.6px) -->
+  <text x="316" y="358" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="end">Rule-Based 5-Iter (-72.7%)</text>
+  <rect x="330" y="338" width="198" height="28" rx="4" fill="#F59E0B" stroke="#18181B" stroke-width="2"/>
+  <text x="538" y="357" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#92400E">26.35% (valid=True)</text>
+
+  <!-- Bar 6: MockDetector Converged (5.0% -> 37.5px) -->
+  <text x="316" y="406" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#18181B" text-anchor="end">Scripted Convergence (Iter 2)</text>
+  <rect x="330" y="386" width="37.5" height="28" rx="4" fill="#3B82F6" stroke="#18181B" stroke-width="2"/>
+  <text x="378" y="405" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#1E40AF">5.00% (&lt; 0.10 Target Met)</text>
+
+  <!-- Footer Note -->
+  <text x="600" y="472" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" fill="#71717A" text-anchor="middle">
+    Measured offline using PerplexityAnalyzerAdapter &amp; RephrasePipeline (0.60-3.52 ms per document).
+  </text>
+</svg>

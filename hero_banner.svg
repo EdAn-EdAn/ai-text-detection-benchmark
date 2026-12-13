@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#E8E0D0" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <!-- Warm Parchment Background -->
+  <rect width="1200" height="400" fill="#FBF7EE"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+
+  <!-- Outer Frame with Ligne-Claire Drop Shadow -->
+  <rect x="34" y="34" width="1140" height="340" rx="14" fill="#18181B"/>
+  <rect x="26" y="26" width="1140" height="340" rx="14" fill="#FFFDF7" stroke="#18181B" stroke-width="3.5"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="26" y="26" width="1140" height="14" rx="4" fill="#D97706" stroke="#18181B" stroke-width="3"/>
+
+  <!-- Left Editorial Badge -->
+  <rect x="66" y="72" width="248" height="34" rx="6" fill="#18181B"/>
+  <rect x="62" y="68" width="248" height="34" rx="6" fill="#FDE68A" stroke="#18181B" stroke-width="2.5"/>
+  <text x="186" y="90" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#18181B" text-anchor="middle" letter-spacing="1.2">BENCHMARK &amp; INTERFACE</text>
+
+  <!-- Main Title -->
+  <text x="62" y="152" font-family="Georgia, Times New Roman, serif" font-size="42" font-weight="700" fill="#18181B">AI Text Detection &amp; Scientific</text>
+  <text x="62" y="200" font-family="Georgia, Times New Roman, serif" font-size="42" font-weight="700" fill="#18181B">Rephrasing Pipeline</text>
+
+  <!-- Subtitle -->
+  <text x="62" y="238" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#3F3F46">
+    Unified detector seams, lossless LaTeX &amp; equation shielding, and iterative &lt; 10% AI convergence.
+  </text>
+
+  <!-- 4 Metric Pills at Bottom -->
+  <!-- Pill 1 -->
+  <rect x="66" y="276" width="240" height="62" rx="8" fill="#18181B"/>
+  <rect x="62" y="272" width="240" height="62" rx="8" fill="#DCFCE7" stroke="#18181B" stroke-width="2.5"/>
+  <text x="182" y="298" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#18181B" text-anchor="middle">146 / 146 Tests</text>
+  <text x="182" y="320" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#166534" text-anchor="middle">122 E2E + 24 Stress Passed</text>
+
+  <!-- Pill 2 -->
+  <rect x="330" y="276" width="240" height="62" rx="8" fill="#18181B"/>
+  <rect x="326" y="272" width="240" height="62" rx="8" fill="#DBEAFE" stroke="#18181B" stroke-width="2.5"/>
+  <text x="446" y="298" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#18181B" text-anchor="middle">&lt; 10% AI Target</text>
+  <text x="446" y="320" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#1E40AF" text-anchor="middle">0.10 Doc / 0.15 Sentence</text>
+
+  <!-- Pill 3 -->
+  <rect x="594" y="276" width="240" height="62" rx="8" fill="#18181B"/>
+  <rect x="590" y="272" width="240" height="62" rx="8" fill="#FEF3C7" stroke="#18181B" stroke-width="2.5"/>
+  <text x="710" y="298" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#18181B" text-anchor="middle">100% Detail Shield</text>
+  <text x="710" y="320" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#92400E" text-anchor="middle">Math, Citations, Units Intact</text>
+
+  <!-- Pill 4 -->
+  <rect x="858" y="276" width="268" height="62" rx="8" fill="#18181B"/>
+  <rect x="854" y="272" width="268" height="62" rx="8" fill="#FCE7F3" stroke="#18181B" stroke-width="2.5"/>
+  <text x="988" y="298" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#18181B" text-anchor="middle">4 Detector Seams</text>
+  <text x="988" y="320" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#9D174D" text-anchor="middle">Sapling, Perplexity, Local, Mock</text>
+
+  <!-- Right Side Minimalist Ink Diagram Motif -->
+  <rect x="898" y="72" width="224" height="172" rx="10" fill="#18181B"/>
+  <rect x="894" y="68" width="224" height="172" rx="10" fill="#F4EFE6" stroke="#18181B" stroke-width="2.5"/>
+  <text x="1006" y="96" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#18181B" text-anchor="middle">SCORE CONVERGENCE</text>
+  <line x1="916" y1="110" x2="1096" y2="110" stroke="#18181B" stroke-width="2"/>
+  <!-- Mini Convergence Curve -->
+  <line x1="924" y1="210" x2="1088" y2="210" stroke="#18181B" stroke-width="2"/>
+  <line x1="924" y1="126" x2="924" y2="210" stroke="#18181B" stroke-width="2"/>
+  <line x1="924" y1="196" x2="1088" y2="196" stroke="#16A34A" stroke-width="2" stroke-dasharray="5,4"/>
+  <polyline points="932,134 1006,172 1080,202" fill="none" stroke="#D97706" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="932" cy="134" r="5" fill="#EF4444" stroke="#18181B" stroke-width="2"/>
+  <circle cx="1006" cy="172" r="5" fill="#F59E0B" stroke="#18181B" stroke-width="2"/>
+  <circle cx="1080" cy="202" r="5" fill="#22C55E" stroke="#18181B" stroke-width="2"/>
+  <text x="954" y="138" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#18181B">0.95</text>
+  <text x="1024" y="170" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#18181B">0.45</text>
+  <text x="1062" y="190" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#166534">0.05</text>
+</svg>
